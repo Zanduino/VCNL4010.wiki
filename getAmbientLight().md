@@ -6,9 +6,10 @@ This function retrieves the most recent ALS (ambient light sensor) reading from 
 
 ### Example:
 
-    VCNL4010 Sensor();  // Instantiate class    
+    VCNL4010 Sensor();                                // Instantiate class    
     ...    
-    while (!Sensor.begin()); // Initialize the VCNL4010
-    uint16_t currentValue = getAmbientLight();
-    Serial.print("Ambient light value is "); // Show message
-    Serial.println(currentValue);
+    while (!Sensor.begin());                          // Initialize the VCNL4010
+    uint16_t currentValue = Sensor.getAmbientLight(); // Retrieve most recent value
+    Serial.print("Ambient light value is ");          // Show message
+    Serial.println(currentValue);                     // Show value
+
