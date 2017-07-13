@@ -1,4 +1,5 @@
 *Arduino* sketch to demonstrate how the processor can be put to sleep in low-energy mode and be woken up by the hardware INT output pin on the VCNL4010 when a given condition is reached.
+<img src="https://github.com/SV-Zanshin/VCNL4010/blob/master/Images/Micro_VCNL4010_bb.png" width="100%"/> 
 
 ## Compatibility
 ### Serial Communications
