@@ -2,6 +2,9 @@
 [Overview](https://github.com/SV-Zanshin/VCNL4010/wiki)  
 [Installation](https://github.com/SV-Zanshin/VCNL4010/wiki/Installation)  
 [Class Instantiation](https://github.com/SV-Zanshin/VCNL4010/wiki/Class-Instantiation)  
+## Sample Programs/Sketches
+[DisplayMeasurements.ino](https://github.com/SV-Zanshin/VCNL4010/wiki/DisplayMeasurements)  
+[WakeOnInterrupt.ino](https://github.com/SV-Zanshin/VCNL4010/wiki/WakeOnInterrupt)  
 ## Public Functions
 [begin()](https://github.com/SV-Zanshin/VCNL4010/wiki/begin())  
 [setProximityHz()](https://github.com/SV-Zanshin/VCNL4010/wiki/setProximityHz())  
