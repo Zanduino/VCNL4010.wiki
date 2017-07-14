@@ -17,6 +17,6 @@
 [clearInterrupt()](https://github.com/SV-Zanshin/VCNL4010/wiki/clearInterrupt())  
 ## Public Variables
 -none-
-## Sample Programs
+## Example Programs
 [DisplayMeasurements.ino](https://github.com/SV-Zanshin/VCNL4010/wiki/DisplayMeasurements.ino)  
 [WakeOnInterrupt.ino](https://github.com/SV-Zanshin/VCNL4010/wiki/WakeOnInterrupt.ino)  
