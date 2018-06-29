@@ -1,6 +1,6 @@
-## begin()
+## begin([address],[I2C Speed])
 
-This function initializes the VCNL4010 device and sets the default values for several attributes. It will return a boolean "true" or "false" depending on whether it can locate a device on the I2C pins.
+This function initializes the VCNL4010 device, defaulting to address 0x13 unless another address is specified and sets the default values for several attributes. It will return a boolean "true" or "false" depending on whether it can locate a device on the I2C pins. The optional "I2C_Speed" parameter specifies the I2C bus speed in Herz, it defaults to I2C_STANDARD_MODE (100KHz) but values of I2C_FAST_MODE (400KHz), I2C_FAST_MODE_PLUS_MODE (1MHz) and I2C_HIGH_SPEED_MODE (3.4MHz) are also accepted.
 
 The defaults are as follow:
 <table>
