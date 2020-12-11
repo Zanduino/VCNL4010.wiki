@@ -49,7 +49,7 @@ The parameters are as follow:
  <tr>
 </table>
 
-Once an interrupt has been raised and the pin pulled down, the condition remains until explicitly cleared by the user using the [clearInterrupt()](https://github.com/SV-Zanshin/VCNL4010/wiki/clearInterrupt()) function.
+Once an interrupt has been raised and the pin pulled down, the condition remains until explicitly cleared by the user using the [clearInterrupt()](https://github.com/Zanduino/VCNL4010/wiki/clearInterrupt()) function.
 
 ***
 

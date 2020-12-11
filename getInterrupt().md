@@ -9,7 +9,7 @@ This function retrieves the values of the interrupt status register. If the retu
  <tr><td>3</td><td>Proximity reading ready</td></tr>
 </table>
 
-The interrupt settings remain until cleared using the [clearInterrupt()](https://github.com/SV-Zanshin/VCNL4010/wiki/clearInterrupt()) function.
+The interrupt settings remain until cleared using the [clearInterrupt()](https://github.com/Zanduino/VCNL4010/wiki/clearInterrupt()) function.
 
 ***
 
