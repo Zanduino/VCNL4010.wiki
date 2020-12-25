@@ -15,6 +15,10 @@
 [getProximity()](https://github.com/Zanduino/VCNL4010/wiki/getProximity())  
 [getInterrupt()](https://github.com/Zanduino/VCNL4010/wiki/getInterrupt())  
 [clearInterrupt()](https://github.com/Zanduino/VCNL4010/wiki/clearInterrupt())  
+[readByte()](https://github.com/Zanduino/VCNL4010/wiki/readByte())  
+[readWord()](https://github.com/Zanduino/VCNL4010/wiki/readWord())  
+[writeByte()](https://github.com/Zanduino/VCNL4010/wiki/writeByte())  
+
 ## Public Variables
 -none-
 ## Example Programs
