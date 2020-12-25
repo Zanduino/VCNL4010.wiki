@@ -22,5 +22,7 @@
 ## Public Variables
 -none-
 ## Example Programs
+[CheckDistance.ino](https://github.com/Zanduino/VCNL4010/wiki/CheckDistance.ino)  
 [DisplayMeasurements.ino](https://github.com/Zanduino/VCNL4010/wiki/DisplayMeasurements.ino)  
+[RegressionTests.ino](https://github.com/Zanduino/VCNL4010/wiki/RegressionTests.ino)  
 [WakeOnInterrupt.ino](https://github.com/Zanduino/VCNL4010/wiki/WakeOnInterrupt.ino)  
